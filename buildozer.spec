@@ -1,7 +1,7 @@
 [app]
-title = Kasir Terminal
+title = Kasir Terminal Andri A
 package.name = kasirterminal
-package.domain = org.kampus
+package.domain = org.kasirandri
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
